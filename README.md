@@ -1,4 +1,4 @@
-# Assignment — Part 4: Data Visualization & Machine Learning
+# Assignment - Part 4: Data Visualization & Machine Learning
 
 **Theme:** Student Performance Analysis & Prediction
 
