@@ -83,8 +83,8 @@ plot8_feature_importance.png    # ML feature coefficients
 
 ## Libraries Used
 
-- pandas       — data loading and exploration
-- matplotlib   — data visualization (5 plots)
-- seaborn      — advanced visualization (2 plots)
-- scikit-learn — machine learning (train/test split, scaling, logistic regression)
-- numpy        — numerical operations
+- pandas       - data loading and exploration
+- matplotlib   - data visualization (5 plots)
+- seaborn      - advanced visualization (2 plots)
+- scikit-learn - machine learning (train/test split, scaling, logistic regression)
+- numpy        - numerical operations
